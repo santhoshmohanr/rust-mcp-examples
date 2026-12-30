@@ -1,0 +1,10 @@
+[package]
+name = "rust-mcp-demo"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anyhow = "1.0.105"
+rmcp = { version = "3.17.1", features = ["server", "macros", "transport-io"] }
+serde = { version = "1.0.230", features = ["derive"] }
+tokio = { version = "1.55.1", features = ["full"] }
